@@ -1,0 +1,60 @@
+* {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    text-decoration: none;
+}
+
+.wrap {
+    width: 100%;
+    height: 800px;
+    margin: 0 auto;
+}
+
+img {
+    width: 100%;
+    height: 100%;
+}
+
+.content {
+    width: 600px;
+    height: 80%;
+    position: absolute;
+    top: 100px;
+    left: 700px;
+}
+
+.wrap .content p {
+    font-size: 25px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.wrap .content form {
+    font-size: 14px;
+    margin-top: 20px;
+    text-align: left;
+    margin-left: 40px;
+}
+
+.wrap .content form input {
+    width: 150px;
+    padding: 5px;
+    margin-top: 18px;
+}
+
+#submit {
+    background-color: green;
+    color: white;
+}
+
+#reset {
+    background-color: green;
+    color: white;
+}
+
+.box {
+    width: 100%;
+    margin-top: 10px;
+    text-align: center;
+}

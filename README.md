@@ -10,6 +10,7 @@ Web 编程技术实验代码，按实验报告编号整理。
 | 4 | 二级导航制作 | `web10` | `04-secondary-navigation/` |
 | 5 | Flexbox 导航 | `web12` | `05-flexbox-navigation/` |
 | 6 | CSS Grid 网格布局 | `web13/expanding.html` | `06-css-grid-layout/` |
+| 7 | 表单制作 | `web15` | `07-form-design/` |
 
 每个实验使用相同的资源结构：
 
